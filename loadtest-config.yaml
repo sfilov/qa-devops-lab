@@ -1,6 +1,6 @@
 test_name: login-smoke-test
 environment_url: https://perf-test.example.local
-virtual_users: 200
+virtual_users: 500
 ramp_up_seconds: 30
 duration_minutes: 5
 think_time_seconds: 2
