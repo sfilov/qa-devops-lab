@@ -1,0 +1,6 @@
+agent_name: uft-agent-01
+target_env: test
+parallel_tests: 12
+timeout_minutes: 15
+log_level: INFO
+report_format: xml

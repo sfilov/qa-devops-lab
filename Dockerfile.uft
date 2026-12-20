@@ -1,0 +1,4 @@
+FROM alpine:latest
+WORKDIR /app
+COPY uft-agent-config.yaml /app/uft-agent-config.yaml
+CMD ["cat", "/app/uft-agent-config.yaml"]
