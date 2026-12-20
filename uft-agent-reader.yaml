@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: uft-agent-reader
+spec:
+  restartPolicy: Never
+  containers:
+    - name: reader
+      image: alpine:latest
+      command: ["cat", "/config/uft-agent-config.yaml"]
+      volumeMounts:
+        - name: uft-config-vol
+          mountPath: /config
+  volumes:
+    - name: uft-config-vol
+      configMap:
+        name: uft-agent-config
